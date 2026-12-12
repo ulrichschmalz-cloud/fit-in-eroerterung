@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Schülertexte überprüfen – Fit in … Erörterung literarischer Texte</title>
+<style>
+:root{--y:#FFFC00;--yt:#FFFDB0;--d:#2A2623;--g:#817C7C;--lg:#D7D2D1;--bg:#F4F2F1;--ok:#1E7B3A;--okb:#E3F4E8;--no:#B3261E;--nob:#FBE9E7;--b:#136A8D;--bt:#E3F2F8}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Fira Sans","Segoe UI",Arial,sans-serif;color:var(--d);background:#fff;line-height:1.5;font-size:17px}
+header{background:var(--y);padding:18px 20px 16px}
+header .k{font-size:13px;font-weight:600;letter-spacing:.02em}
+header h1{margin:4px 0 2px;font-size:26px;line-height:1.2}
+header p{margin:0;font-size:15px}
+main{max-width:860px;margin:0 auto;padding:18px 16px 40px}
+a{color:var(--b)}
+.nav{font-size:14px;margin-bottom:10px}
+.task{border:1px solid var(--lg);border-radius:10px;padding:16px 16px 12px;margin:18px 0;background:#fff}
+.task h2{font-size:19px;margin:0 0 6px}
+.instr{margin:0 0 10px;color:#4a4542}
+.text{background:var(--bg);border-radius:8px;padding:12px 14px;margin:8px 0}
+.text .src{font-size:12.5px;color:var(--g);margin-top:6px}
+.quote{font-style:italic}
+.row{display:flex;gap:10px;align-items:flex-start;padding:8px 6px;border-bottom:1px solid var(--bg);flex-wrap:wrap}
+.row .it{flex:1 1 380px}
+select,textarea{font:inherit;font-size:15px;padding:6px 8px;border:1px solid var(--g);border-radius:6px;background:#fff;color:var(--d)}
+select{max-width:100%}
+textarea{width:100%;min-height:130px}
+.opt{display:block;padding:7px 10px;margin:5px 0;border:1px solid var(--lg);border-radius:8px;cursor:pointer}
+.opt input{margin-right:8px}
+.btns{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;font-size:15px;font-weight:600;border:0;border-radius:8px;padding:8px 14px;cursor:pointer;background:var(--d);color:#fff}
+button.sec{background:var(--bg);color:var(--d);border:1px solid var(--lg)}
+button.mv{padding:2px 9px;font-size:14px;background:var(--bg);color:var(--d);border:1px solid var(--lg)}
+.fb{font-size:14.5px;margin-top:4px;padding:6px 9px;border-radius:6px;display:none}
+.fb.ok{display:block;background:var(--okb);color:var(--ok)}
+.fb.no{display:block;background:var(--nob);color:var(--no)}
+.fb.info{display:block;background:var(--bt);color:#0d4a63}
+.sum{font-weight:600;margin-top:8px}
+.ord{display:flex;gap:8px;align-items:center;padding:7px 6px;border:1px solid var(--lg);border-radius:8px;margin:5px 0;background:#fff}
+.ord .t{flex:1}
+.gap select{margin:0 3px}
+.gap{line-height:2.2}
+.model{display:none;background:var(--yt);border-radius:8px;padding:10px 12px;margin-top:8px}
+.tag{display:inline-block;font-size:12px;font-weight:700;background:var(--d);color:var(--y);border-radius:4px;padding:1px 6px;margin-right:6px}
+.legend{font-size:14px;background:var(--bg);border-radius:8px;padding:8px 12px;margin:6px 0 10px}
+.score{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--lg);padding:6px 0;font-size:14px;z-index:2}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{border:1px solid var(--lg);border-radius:10px;padding:12px 14px;text-decoration:none;color:var(--d);display:block}
+.card:hover{background:var(--yt)}
+.card b{display:block;font-size:17px}
+.card span{font-size:14px;color:#4a4542}
+.card .m{font-size:12px;font-weight:700;background:var(--y);padding:1px 6px;border-radius:4px;display:inline-block;margin-bottom:4px}
+footer{font-size:13px;color:var(--g);text-align:center;padding:20px}
+@media print{.btns,button{display:none}}
+</style></head>
+<body>
+<header><div class="k">Fit in … Erörterung literarischer Texte · interaktiv</div><h1>Schülertexte überprüfen</h1><p>Randkorrektur, holistisches Urteil, Gutachten</p></header>
+<main>
+<div class="nav"><a href="index.html">← Übersicht aller Übungen</a> · Handbuch: Modul 4, M10–M12, Übung 4</div>
+<div class="score" id="score">Bisher richtig: 0 von 0</div>
+<p>Drei konstruierte Auszüge (Hauptteil-Ausschnitt mit Schluss), jeweils als repräsentativ für die Gesamtarbeit gedacht. Setzen Sie Korrekturzeichen, ordnen Sie den Text einer Notenbeschreibung zu und formulieren Sie Gutachtenbausteine. Bewertet wird holistisch – die Zahl der Zeichen ergibt keine Note.</p>
+</main>
+<footer>Ulrich Schmalz · Lehrgang „Fit in … Erörterung literarischer Texte“ · Die Schülertexte sind konstruierte Übungstexte.</footer>
+<script>window.DATA = {"slug": "texte-pruefen", "tasks": [{"type": "info", "title": "Text A – Aufgabe M5-A (Leistungsfach)", "text": "<b>Aufgabe:<\/b> Erörtern Sie ausgehend von Schillers Position, inwieweit Bertolt Brechts Parabelstück „Der gute Mensch von Sezuan“ die Bühne als moralische Gerichtsinstanz versteht."}, {"type": "mark", "title": "A1 Randkorrektur", "tags": [["Ne", "Nacherzählung"], ["Bel", "Beleg fehlt/ungedeutet"], ["Log", "Schlussregel fehlt / Bruch"], ["Th", "Bezug zur These fehlt"], ["Kon", "Kontext unverbunden"], ["A/R", "Ausdruck/Richtigkeit"], ["✓", "gelungen"]], "sents": [{"t": "Schiller schreibt der Bühne eine richterliche Funktion zu: Sie solle dort urteilen, wo die weltliche Justiz versagt, und dem Publikum als „Schule der praktischen Weisheit“ dienen.", "a": ["✓", "-"], "why": "Präzise, eigenständige Wiedergabe der Position."}, {"t": "Auf den ersten Blick scheint Brechts Parabelstück diesem Anspruch geradezu wörtlich zu folgen, denn das 10. Bild ist als Gerichtsverhandlung gestaltet.", "a": ["✓", "-"], "why": "Stützender Beleg, direkt auf die Position bezogen."}, {"t": "Als Shen Te sich zu erkennen gibt, sprechen die Götter kein Urteil, sondern ziehen sich auf ihr Gebot zurück und entschwinden auf einer rosa Wolke.", "a": ["-", "✓"], "why": "Treffender Gegenbeleg."}, {"t": "Die Instanz, die richten soll, verweigert das Richten.", "a": ["✓"], "why": "Pointierte Deutung – der Beleg wird funktionalisiert."}, {"t": "Man könnte einwenden, dass das Stück dennoch eine klare Moral vermittelt. Dieser Einwand trifft zu, verfehlt aber den entscheidenden Punkt: Das Urteil wird dem Publikum aufgetragen.", "a": ["✓"], "why": "Einräumen – Entkräften – Gewichten."}, {"t": "Schillers Position trifft Brechts Stück daher nur in verwandelter Form: Die Bühne richtet nicht mehr selbst, sondern verlagert das Gericht in den Zuschauerraum.", "a": ["✓"], "why": "Urteil als Synthese mit Präzisierung der These."}]}, {"type": "mc", "title": "A2 Holistische Einschätzung", "shuffle": false, "q": "Welcher Notenbeschreibung entspricht Text A als repräsentativer Ausschnitt?", "opts": [{"t": "sehr gut (15–13)", "ok": true, "fb": "Vertretbar: Tendenz sehr gut bis gut (13–12 NP). Für eine glatte 1 wäre eine breitere Belegbasis aus weiteren Bildern zu erwarten."}, {"t": "gut (12–10)", "ok": true, "fb": "Vertretbar: Tendenz sehr gut bis gut (13–12 NP) – die Argumentation ist differenziert, die Belegbasis noch schmal."}, {"t": "befriedigend (9–7)", "fb": "Zu streng: Position, Abwägung und Urteil sind deutlich über „befriedigend“."}, {"t": "ausreichend (6–4)", "fb": "Deutlich zu streng."}, {"t": "mangelhaft (3–1)", "fb": "Deutlich zu streng."}]}, {"type": "info", "title": "Text B – Aufgabe M5-A (Leistungsfach)", "text": "Gleiche Aufgabe wie Text A. Rechtschreib- und Grammatikfehler sind im Original belassen."}, {"type": "mark", "title": "B1 Randkorrektur", "tags": [["Ne", "Nacherzählung"], ["Bel", "Beleg fehlt/ungedeutet"], ["Log", "Schlussregel fehlt / Bruch"], ["Th", "Bezug zur These fehlt"], ["Kon", "Kontext unverbunden"], ["A/R", "Ausdruck/Richtigkeit"], ["✓", "gelungen"]], "sents": [{"t": "Schiller meint, das das Theater wie ein Gericht ist.", "a": ["A/R", "Th"], "why": "Position verkürzt (Gericht nur als Vergleich, „dort, wo die Justiz endet“ fehlt); „das/dass“."}, {"t": "Das sehe ich auch so, den in dem Stück „Der gute Mensch von Sezuan“ gibt es am Ende ein Gericht.", "a": ["Log", "A/R"], "why": "Zustimmung statt Prüfung; der Schluss vom Motiv „Gericht“ auf Schillers Funktion ist ein Fehlschluss; „den/denn“."}, {"t": "Am Anfang kommen drei Götter nach Sezuan und suchen einen guten Menschen. Sie finden Shen Te, die eine Prostituierte ist und geben ihr Geld. Sie kauft sich einen Tabakladen.", "a": ["Ne"], "why": "Handlungswiedergabe ohne argumentative Funktion."}, {"t": "Deshalb erfindet sie den Vetter Shui Ta, der streng ist. Später verliebt sie sich in den Flieger Yang Sun, der aber nur ihr Geld will.", "a": ["Ne"], "why": "Weiter Nacherzählung."}, {"t": "Brecht hat das epische Theater erfunden, mit dem Verfremdungseffekt. Er wollte, das die Zuschauer nachdenken.", "a": ["Kon", "A/R"], "why": "Kontextwissen angehängt, nicht auf die These bezogen."}, {"t": "Es gibt aber auch Gegenargumente. Die Götter helfen Shen Te nicht. Das ist eigentlich nicht wie ein Gericht.", "a": ["Bel", "Log"], "why": "Richtiger Ansatz, aber ungedeutet und ohne Gewichtung."}, {"t": "Insgesamt stimme ich Schiller zu, weil es im Stück ein Gericht gibt und das Theater uns etwas lernt. Man sollte immer gut sein, auch wenn es schwer ist.", "a": ["Th", "A/R"], "why": "Pauschales, moralisierendes Urteil ohne Bezug zur Leitfrage; „uns etwas lernt“."}]}, {"type": "mc", "title": "B2 Holistische Einschätzung", "shuffle": false, "q": "Welcher Notenbeschreibung entspricht Text B als repräsentativer Ausschnitt?", "opts": [{"t": "sehr gut (15–13)", "fb": "Deutlich zu gut."}, {"t": "gut (12–10)", "fb": "Deutlich zu gut."}, {"t": "befriedigend (9–7)", "fb": "Zu gut: Die Aufgabe ist nur im Ansatz erkannt; Nacherzählung überwiegt."}, {"t": "ausreichend (6–4)", "ok": true, "fb": "Vertretbar: Tendenz ausreichend bis mangelhaft (04–03 NP)."}, {"t": "mangelhaft (3–1)", "ok": true, "fb": "Vertretbar: Tendenz ausreichend bis mangelhaft (04–03 NP). Ein Gegenargument ist immerhin angedeutet."}]}, {"type": "write", "title": "B3 Gutachtenbausteine", "instr": "Formulieren Sie für Text B einen Baustein „Verstehensleistung –“ und einen Feed-forward-Hinweis.", "model": "„Sie geben Schillers Position nur verkürzt wieder; dadurch gerät der Anspruch der Bühne, dort zu urteilen, wo die Justiz versagt, aus dem Blick. Ihre Darstellung der Handlung ist zutreffend, wird aber nicht für die Argumentation genutzt.“ – <b>Feed-forward:<\/b> „Wählen Sie für die nächste Erörterung drei Schlüsselstellen und formulieren Sie nach jedem Beleg ausdrücklich, was er für die These bedeutet.“"}, {"type": "info", "title": "Text C – Aufgabe M5-C (Basisfach)", "text": "<div class='quote'>„Aufklärung ist der Ausgang des Menschen aus seiner selbst verschuldeten Unmündigkeit. Unmündigkeit ist das Unvermögen, sich seines Verstandes ohne Leitung eines anderen zu bedienen. Selbstverschuldet ist diese Unmündigkeit, wenn die Ursache derselben nicht am Mangel des Verstandes, sondern der Entschließung und des Mutes liegt, sich seiner ohne Leitung eines andern zu bedienen. Sapere aude! Habe Mut, dich deines eigenen Verstandes zu bedienen! ist also der Wahlspruch der Aufklärung.“<\/div><div class='src'>Immanuel Kant: Beantwortung der Frage: Was ist Aufklärung? In: Berlinische Monatsschrift 4 (1784), S. 481–494, hier S. 481; modernisiert nach: Kant: Werkausgabe, hg. von W. Weischedel, Bd. XI, Frankfurt a. M.: Suhrkamp 1977, S. 53.<\/div><p style='margin:8px 0 0'><b>Aufgabe:<\/b> Erläutern Sie Kants Begriff der „selbst verschuldeten Unmündigkeit“ und erörtern Sie, ob Woyzecks Handeln und Scheitern in diesem Sinn als selbst verschuldet gelten kann.<\/p>"}, {"type": "mark", "title": "C1 Randkorrektur", "tags": [["Ne", "Nacherzählung"], ["Bel", "Beleg fehlt/ungedeutet"], ["Log", "Schlussregel fehlt / Bruch"], ["Th", "Bezug zur These fehlt"], ["Kon", "Kontext unverbunden"], ["A/R", "Ausdruck/Richtigkeit"], ["✓", "gelungen"]], "sents": [{"t": "Kant versteht unter Unmündigkeit, dass jemand seinen Verstand nicht ohne Anleitung eines anderen benutzen kann. Selbst verschuldet ist sie, wenn es nicht am Verstand, sondern am Mut fehlt.", "a": ["✓", "-"], "why": "Begriff zutreffend und in eigenen Worten erläutert."}, {"t": "Woyzeck ordnet sich dem Hauptmann und dem Doktor fast immer unter. In der Rasierszene sagt er immer wieder nur „Jawohl, Herr Hauptmann“.", "a": ["-", "✓"], "why": "Passender Beleg."}, {"t": "Das zeigt, dass er sich nicht traut, seinen eigenen Verstand zu benutzen.", "a": ["Log"], "why": "Kurzschluss: Unterordnung kann auch Abhängigkeit vom Vorgesetzten bedeuten – die Schlussregel fehlt."}, {"t": "Beim Doktor isst er nur Erbsen, weil er dafür Geld bekommt.", "a": ["Bel"], "why": "Beleg ohne Deutung und ohne Bezug zur Frage der Verschuldung."}, {"t": "Allerdings ist Woyzeck sehr arm und braucht das Geld für Marie und das Kind. Deshalb kann man nicht sagen, dass er nur feige ist.", "a": ["✓", "-"], "why": "Gegenargument erkannt und auf Kants Kriterium (Mut) bezogen – noch knapp."}, {"t": "Büchner war ein Revolutionär und hat den Hessischen Landboten geschrieben.", "a": ["Kon"], "why": "Kontext ohne Funktion für das Argument."}, {"t": "Am Ende tötet Woyzeck Marie.", "a": ["Ne", "Bel"], "why": "Für die Verschuldungsfrage zentral, aber nur referiert."}, {"t": "Insgesamt ist Woyzeck zum Teil selbst schuld, zum Teil sind die Verhältnisse schuld.", "a": ["Th", "Log"], "why": "Urteil vorhanden, aber pauschal; Kants Kriterium wird nicht mehr aufgegriffen."}]}, {"type": "mc", "title": "C2 Holistische Einschätzung (Basisfach)", "shuffle": false, "q": "Welcher Notenbeschreibung entspricht Text C als repräsentativer Ausschnitt?", "opts": [{"t": "sehr gut (15–13)", "fb": "Zu gut."}, {"t": "gut (12–10)", "fb": "Zu gut: Belege bleiben teils ungedeutet, das Urteil pauschal."}, {"t": "befriedigend (9–7)", "ok": true, "fb": "Vertretbar: Tendenz befriedigend bis ausreichend (08–06 NP). Begriff sicher erläutert, Abwägung im Ansatz."}, {"t": "ausreichend (6–4)", "ok": true, "fb": "Vertretbar für den unteren Rand (06 NP), wenn man die fehlende Deutung stärker gewichtet."}, {"t": "mangelhaft (3–1)", "fb": "Zu streng: Aufgabe erkannt, Begriff korrekt, Gegenargument vorhanden."}]}, {"type": "write", "title": "C3 Feed-forward", "instr": "Formulieren Sie einen konkreten Entwicklungshinweis für die Verfasserin bzw. den Verfasser von Text C.", "model": "„Sie wählen passende Belege. Prüfen Sie im nächsten Schritt jeden Beleg an Kants Kriterium: Fehlt Woyzeck der Mut – oder fehlen ihm Mittel und Freiheit? Formulieren Sie Ihr Urteil so, dass es dieses Kriterium ausdrücklich aufgreift.“"}]};</script>
+<script>
+const D = window.DATA;
+const $ = (s, e = document) => e.querySelector(s);
+const el = (t, cls, html) => { const n = document.createElement(t); if (cls) n.className = cls; if (html !== undefined) n.innerHTML = html; return n; };
+const shuffle = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+const results = {};
+function setScore(id, got, of) { results[id] = [got, of]; let g = 0, o = 0; Object.values(results).forEach(r => { g += r[0]; o += r[1]; }); const s = $('#score'); if (s) s.textContent = 'Bisher richtig: ' + g + ' von ' + o; }
+function fb(node, cls, html) { node.className = 'fb ' + cls; node.innerHTML = html; }
+
+function sortTask(t, box, id) {
+  const rows = [];
+  const items = t.shuffle === false ? t.items : shuffle(t.items);
+  items.forEach(it => {
+    const r = el('div', 'row'); r.appendChild(el('div', 'it', it.t));
+    const s = el('select'); s.appendChild(new Option('– wählen –', ''));
+    t.cats.forEach((c, i) => s.appendChild(new Option(c, String(i))));
+    const f = el('div', 'fb'); const w = el('div'); w.style.flex = '0 0 auto'; w.appendChild(s);
+    r.appendChild(w); r.appendChild(f); f.style.flexBasis = '100%';
+    box.appendChild(r); rows.push({ it, s, f });
+  });
+  const sum = el('div', 'sum');
+  addBtns(box, () => {
+    let got = 0;
+    rows.forEach(({ it, s, f }) => {
+      const ok = s.value === String(it.c);
+      if (ok) got++;
+      fb(f, ok ? 'ok' : 'no', (ok ? '✓ ' : '✗ Richtig: <b>' + t.cats[it.c] + '</b>. ') + (it.why || ''));
+    });
+    sum.textContent = got + ' von ' + rows.length + ' richtig.'; setScore(id, got, rows.length);
+  }, () => { rows.forEach(({ s, f }) => { s.value = ''; f.className = 'fb'; }); sum.textContent = ''; });
+  box.appendChild(sum);
+}
+
+function mcTask(t, box, id) {
+  const name = 'q' + id; const labels = [];
+  const opts = t.shuffle === false ? t.opts : shuffle(t.opts);
+  opts.forEach((o, i) => { const l = el('label', 'opt'); const r = el('input'); r.type = 'radio'; r.name = name; r.value = i; l.appendChild(r); l.appendChild(el('span', '', o.t)); box.appendChild(l); labels.push({ l, r, o }); });
+  const f = el('div', 'fb'); box.appendChild(f);
+  addBtns(box, () => {
+    const c = labels.find(x => x.r.checked);
+    if (!c) { fb(f, 'info', 'Bitte zuerst eine Antwort wählen.'); return; }
+    fb(f, c.o.ok ? 'ok' : 'no', (c.o.ok ? '✓ ' : '✗ ') + (c.o.fb || ''));
+    setScore(id, c.o.ok ? 1 : 0, 1);
+  }, () => { labels.forEach(x => x.r.checked = false); f.className = 'fb'; });
+}
+
+function multiTask(t, box, id) {
+  const labels = [];
+  t.opts.forEach(o => { const l = el('label', 'opt'); const r = el('input'); r.type = 'checkbox'; l.appendChild(r); l.appendChild(el('span', '', o.t)); box.appendChild(l); labels.push({ l, r, o }); });
+  const f = el('div', 'fb'); box.appendChild(f);
+  addBtns(box, () => {
+    let got = 0;
+    labels.forEach(x => { const ok = x.r.checked === !!x.o.ok; if (ok) got++; x.l.style.background = x.o.ok ? 'var(--okb)' : (x.r.checked ? 'var(--nob)' : ''); });
+    fb(f, got === labels.length ? 'ok' : 'no', (got === labels.length ? '✓ Alles richtig. ' : '✗ Grün markiert sind die zutreffenden Antworten. ') + (t.fb || ''));
+    setScore(id, got === labels.length ? 1 : 0, 1);
+  }, () => { labels.forEach(x => { x.r.checked = false; x.l.style.background = ''; }); f.className = 'fb'; });
+}
+
+function orderTask(t, box, id) {
+  const list = el('div'); box.appendChild(list);
+  let cur = shuffle(t.items.map((x, i) => i));
+  if (cur.every((v, i) => v === i) && cur.length > 1) cur.reverse();
+  const draw = () => {
+    list.innerHTML = '';
+    cur.forEach((idx, pos) => {
+      const r = el('div', 'ord');
+      const up = el('button', 'mv', '▲'); up.title = 'nach oben'; up.onclick = () => { if (pos > 0) { [cur[pos - 1], cur[pos]] = [cur[pos], cur[pos - 1]]; draw(); } };
+      const dn = el('button', 'mv', '▼'); dn.title = 'nach unten'; dn.onclick = () => { if (pos < cur.length - 1) { [cur[pos + 1], cur[pos]] = [cur[pos], cur[pos + 1]]; draw(); } };
+      r.appendChild(el('b', '', (pos + 1) + '.')); r.appendChild(el('span', 't', t.items[idx])); r.appendChild(up); r.appendChild(dn); list.appendChild(r);
+    });
+  };
+  draw();
+  const f = el('div', 'fb'); box.appendChild(f);
+  addBtns(box, () => {
+    const ok = cur.every((v, i) => v === i);
+    fb(f, ok ? 'ok' : 'no', (ok ? '✓ Richtige Reihenfolge. ' : '✗ Noch nicht. Richtig wäre: ' + t.items.map((x, i) => (i + 1) + '. ' + x.replace(/<[^>]+>/g, '').slice(0, 60) + '…').join(' | ') + ' ') + (t.why || ''));
+    setScore(id, ok ? 1 : 0, 1);
+  }, () => { cur = shuffle(t.items.map((x, i) => i)); draw(); f.className = 'fb'; });
+}
+
+function gapTask(t, box, id) {
+  const p = el('div', 'gap text'); const sels = [];
+  t.parts.forEach(part => {
+    if (typeof part === 'string') p.appendChild(document.createTextNode(part));
+    else { const s = el('select'); s.appendChild(new Option('…', '')); part.opts.forEach((o, i) => s.appendChild(new Option(o, String(i)))); p.appendChild(s); sels.push({ s, part }); }
+  });
+  box.appendChild(p);
+  const f = el('div', 'fb'); box.appendChild(f);
+  addBtns(box, () => {
+    let got = 0;
+    sels.forEach(({ s, part }) => { const ok = s.value === String(part.a); if (ok) got++; s.style.borderColor = ok ? 'var(--ok)' : 'var(--no)'; s.style.background = ok ? 'var(--okb)' : 'var(--nob)'; });
+    fb(f, got === sels.length ? 'ok' : 'no', got + ' von ' + sels.length + ' Lücken passend. ' + (t.why || ''));
+    setScore(id, got, sels.length);
+  }, () => { sels.forEach(({ s }) => { s.value = ''; s.style.borderColor = ''; s.style.background = ''; }); f.className = 'fb'; });
+}
+
+function markTask(t, box, id) {
+  const lg = el('div', 'legend', '<b>Korrekturzeichen:</b> ' + t.tags.map(x => '<span class="tag">' + x[0] + '</span>' + x[1]).join(' &nbsp; '));
+  box.appendChild(lg);
+  const rows = [];
+  t.sents.forEach((st, i) => {
+    const r = el('div', 'row'); r.appendChild(el('div', 'it', '<span style="color:var(--g);font-size:13px">(' + (i + 1) + ')</span> ' + st.t));
+    const s = el('select'); s.appendChild(new Option('– kein Zeichen –', '-'));
+    t.tags.forEach(x => s.appendChild(new Option(x[0] + ' – ' + x[1], x[0])));
+    const w = el('div'); w.appendChild(s); r.appendChild(w);
+    const f = el('div', 'fb'); f.style.flexBasis = '100%'; r.appendChild(f);
+    box.appendChild(r); rows.push({ st, s, f });
+  });
+  const sum = el('div', 'sum');
+  addBtns(box, () => {
+    let got = 0;
+    rows.forEach(({ st, s, f }) => {
+      const ok = st.a.includes(s.value); if (ok) got++;
+      const exp = st.a.map(x => x === '-' ? 'kein Zeichen' : x).join(' oder ');
+      fb(f, ok ? 'ok' : 'no', (ok ? '✓ ' : '✗ Expertenvorschlag: <b>' + exp + '</b>. ') + st.why);
+    });
+    sum.textContent = got + ' von ' + rows.length + ' Einschätzungen stimmen mit dem Expertenvorschlag überein. Abweichungen sind Anlass zum Gespräch – nicht automatisch Fehler.';
+    setScore(id, got, rows.length);
+  }, () => { rows.forEach(({ s, f }) => { s.value = '-'; f.className = 'fb'; }); sum.textContent = ''; }, 'Mit Expertenvorschlag vergleichen');
+  box.appendChild(sum);
+}
+
+function writeTask(t, box, id) {
+  const ta = el('textarea'); ta.placeholder = t.ph || 'Ihr Text …';
+  const key = 'fie-' + D.slug + '-' + id;
+  try { ta.value = localStorage.getItem(key) || ''; } catch (e) { }
+  ta.oninput = () => { try { localStorage.setItem(key, ta.value); } catch (e) { } };
+  box.appendChild(ta);
+  const m = el('div', 'model', '<b>Musterlösung / Vergleichstext:</b><br>' + t.model); box.appendChild(m);
+  const b = el('div', 'btns'); const sh = el('button', '', 'Musterlösung zeigen'); sh.onclick = () => { m.style.display = m.style.display === 'block' ? 'none' : 'block'; };
+  b.appendChild(sh); box.appendChild(b);
+}
+
+function addBtns(box, check, reset, label) {
+  const b = el('div', 'btns'); const c = el('button', '', label || 'Prüfen'); c.onclick = check;
+  const r = el('button', 'sec', 'Zurücksetzen'); r.onclick = reset; b.appendChild(c); b.appendChild(r); box.appendChild(b);
+}
+
+function render() {
+  const m = $('main');
+  D.tasks.forEach((t, i) => {
+    const box = el('section', 'task');
+    if (t.title) box.appendChild(el('h2', '', t.title));
+    if (t.instr) box.appendChild(el('p', 'instr', t.instr));
+    if (t.text) box.appendChild(el('div', 'text', t.text));
+    if (t.q) box.appendChild(el('p', '', '<b>' + t.q + '</b>'));
+    const id = String(i);
+    ({ sort: sortTask, mc: mcTask, multi: multiTask, order: orderTask, gap: gapTask, mark: markTask, write: writeTask, info: () => { } })[t.type](t, box, id);
+    m.appendChild(box);
+  });
+}
+render();
+</script>
+</body></html>

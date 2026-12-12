@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Urteilen und einleiten – Fit in … Erörterung literarischer Texte</title>
+<style>
+:root{--y:#FFFC00;--yt:#FFFDB0;--d:#2A2623;--g:#817C7C;--lg:#D7D2D1;--bg:#F4F2F1;--ok:#1E7B3A;--okb:#E3F4E8;--no:#B3261E;--nob:#FBE9E7;--b:#136A8D;--bt:#E3F2F8}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Fira Sans","Segoe UI",Arial,sans-serif;color:var(--d);background:#fff;line-height:1.5;font-size:17px}
+header{background:var(--y);padding:18px 20px 16px}
+header .k{font-size:13px;font-weight:600;letter-spacing:.02em}
+header h1{margin:4px 0 2px;font-size:26px;line-height:1.2}
+header p{margin:0;font-size:15px}
+main{max-width:860px;margin:0 auto;padding:18px 16px 40px}
+a{color:var(--b)}
+.nav{font-size:14px;margin-bottom:10px}
+.task{border:1px solid var(--lg);border-radius:10px;padding:16px 16px 12px;margin:18px 0;background:#fff}
+.task h2{font-size:19px;margin:0 0 6px}
+.instr{margin:0 0 10px;color:#4a4542}
+.text{background:var(--bg);border-radius:8px;padding:12px 14px;margin:8px 0}
+.text .src{font-size:12.5px;color:var(--g);margin-top:6px}
+.quote{font-style:italic}
+.row{display:flex;gap:10px;align-items:flex-start;padding:8px 6px;border-bottom:1px solid var(--bg);flex-wrap:wrap}
+.row .it{flex:1 1 380px}
+select,textarea{font:inherit;font-size:15px;padding:6px 8px;border:1px solid var(--g);border-radius:6px;background:#fff;color:var(--d)}
+select{max-width:100%}
+textarea{width:100%;min-height:130px}
+.opt{display:block;padding:7px 10px;margin:5px 0;border:1px solid var(--lg);border-radius:8px;cursor:pointer}
+.opt input{margin-right:8px}
+.btns{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;font-size:15px;font-weight:600;border:0;border-radius:8px;padding:8px 14px;cursor:pointer;background:var(--d);color:#fff}
+button.sec{background:var(--bg);color:var(--d);border:1px solid var(--lg)}
+button.mv{padding:2px 9px;font-size:14px;background:var(--bg);color:var(--d);border:1px solid var(--lg)}
+.fb{font-size:14.5px;margin-top:4px;padding:6px 9px;border-radius:6px;display:none}
+.fb.ok{display:block;background:var(--okb);color:var(--ok)}
+.fb.no{display:block;background:var(--nob);color:var(--no)}
+.fb.info{display:block;background:var(--bt);color:#0d4a63}
+.sum{font-weight:600;margin-top:8px}
+.ord{display:flex;gap:8px;align-items:center;padding:7px 6px;border:1px solid var(--lg);border-radius:8px;margin:5px 0;background:#fff}
+.ord .t{flex:1}
+.gap select{margin:0 3px}
+.gap{line-height:2.2}
+.model{display:none;background:var(--yt);border-radius:8px;padding:10px 12px;margin-top:8px}
+.tag{display:inline-block;font-size:12px;font-weight:700;background:var(--d);color:var(--y);border-radius:4px;padding:1px 6px;margin-right:6px}
+.legend{font-size:14px;background:var(--bg);border-radius:8px;padding:8px 12px;margin:6px 0 10px}
+.score{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--lg);padding:6px 0;font-size:14px;z-index:2}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{border:1px solid var(--lg);border-radius:10px;padding:12px 14px;text-decoration:none;color:var(--d);display:block}
+.card:hover{background:var(--yt)}
+.card b{display:block;font-size:17px}
+.card span{font-size:14px;color:#4a4542}
+.card .m{font-size:12px;font-weight:700;background:var(--y);padding:1px 6px;border-radius:4px;display:inline-block;margin-bottom:4px}
+footer{font-size:13px;color:var(--g);text-align:center;padding:20px}
+@media print{.btns,button{display:none}}
+</style></head>
+<body>
+<header><div class="k">Fit in … Erörterung literarischer Texte · interaktiv</div><h1>Urteilen und einleiten</h1><p>Schlüsse und Einleitungen bewerten</p></header>
+<main>
+<div class="nav"><a href="index.html">← Übersicht aller Übungen</a> · Handbuch: Modul 3, Übung 3 (Station 3), M8 Einleitungs-Werkstatt</div>
+<div class="score" id="score">Bisher richtig: 0 von 0</div>
+<p>Ein Urteil gewichtet und präzisiert – es fasst nicht nur zusammen.</p>
+</main>
+<footer>Ulrich Schmalz · Lehrgang „Fit in … Erörterung literarischer Texte“ · Die Schülertexte sind konstruierte Übungstexte.</footer>
+<script>window.DATA = {"slug": "ue5-urteilen", "tasks": [{"type": "order", "title": "1 Schlusssätze in eine Rangfolge bringen", "instr": "Aufgabe M5-A (Sezuan/Schiller). Ordnen Sie vom stärksten zum schwächsten Schluss.", "items": ["„Die These trifft auf die Figurenebene zu, verkennt aber die Funktion des Epilogs; treffender wäre es, von einer Verlagerung des Urteils ins Publikum zu sprechen.“", "„Insgesamt stimme ich der These zu, weil es viele Belege gibt.“", "„Ob Brecht Schiller zustimmen würde, kann man nicht wissen, da beide aus verschiedenen Zeiten stammen.“"], "why": "Der erste Satz präzisiert und begrenzt; der zweite urteilt pauschal; der dritte verweigert das Urteil mit einem sachfremden Argument."}, {"type": "mc", "title": "2 Einleitungs-Werkstatt", "q": "Welche Einleitung ist für die Aufgabe M5-B (Gittersee/Kant) am besten geeignet?", "opts": [{"t": "„Charlotte Gneuß hat mit <i>Gittersee<\/i> 2023 ihren ersten Roman vorgelegt, der viel Aufmerksamkeit erhielt.“", "fb": "Biografisches ohne Bezug zur Aufgabe."}, {"t": "„Kant bestimmt Aufklärung als Ausgang aus selbst verschuldeter Unmündigkeit – einer Abhängigkeit, die nicht aus fehlendem Verstand, sondern aus fehlendem Mut entsteht. Ob Karins Entwicklung in <i>Gittersee<\/i> diesem Weg entspricht oder ob der Roman gerade zeigt, wie fremde ‚Leitung‘ Mündigkeit verhindert, ist im Folgenden zu prüfen.“", "ok": true, "fb": "Position präzise erfasst, Leitfrage formuliert, Spannung angelegt."}, {"t": "„In dieser Erörterung geht es um Kant und um Karin. Zuerst schreibe ich die Pro-Argumente, dann die Contra-Argumente.“", "fb": "Ankündigung statt Problemaufriss; Position und Leitfrage fehlen."}]}, {"type": "mc", "title": "3 Urteil oder Zusammenfassung?", "q": "„Es gibt also Argumente dafür und dagegen. Beide Seiten haben recht.“ Was fehlt diesem Schluss vor allem?", "opts": [{"t": "Ein weiteres Zitat.", "fb": "Zitate tragen im Schluss wenig – es fehlt die Gewichtung."}, {"t": "Gewichtung und Präzisierung der These.", "ok": true, "fb": "Ein Urteil sagt, <i>inwieweit<\/i> und <i>in welcher Hinsicht<\/i> die These trägt."}, {"t": "Eine Zusammenfassung der Handlung.", "fb": "Handlungsreferat gehört nicht in den Schluss."}]}]};</script>
+<script>
+const D = window.DATA;
+const $ = (s, e = document) => e.querySelector(s);
+const el = (t, cls, html) => { const n = document.createElement(t); if (cls) n.className = cls; if (html !== undefined) n.innerHTML = html; return n; };
+const shuffle = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+const results = {};
+function setScore(id, got, of) { results[id] = [got, of]; let g = 0, o = 0; Object.values(results).forEach(r => { g += r[0]; o += r[1]; }); const s = $('#score'); if (s) s.textContent = 'Bisher richtig: ' + g + ' von ' + o; }
+function fb(node, cls, html) { node.className = 'fb ' + cls; node.innerHTML = html; }
+
+function sortTask(t, box, id) {
+  const rows = [];
+  const items = t.shuffle === false ? t.items : shuffle(t.items);
+  items.forEach(it => {
+    const r = el('div', 'row'); r.appendChild(el('div', 'it', it.t));
+    const s = el('select'); s.appendChild(new Option('– wählen –', ''));
+    t.cats.forEach((c, i) => s.appendChild(new Option(c, String(i))));
+    const f = el('div', 'fb'); const w = el('div'); w.style.flex = '0 0 auto'; w.appendChild(s);
+    r.appendChild(w); r.appendChild(f); f.style.flexBasis = '100%';
+    box.appendChild(r); rows.push({ it, s, f });
+  });
+  const sum = el('div', 'sum');
+  addBtns(box, () => {
+    let got = 0;
+    rows.forEach(({ it, s, f }) => {
+      const ok = s.value === String(it.c);
+      if (ok) got++;
+      fb(f, ok ? 'ok' : 'no', (ok ? '✓ ' : '✗ Richtig: <b>' + t.cats[it.c] + '</b>. ') + (it.why || ''));
+    });
+    sum.textContent = got + ' von ' + rows.length + ' richtig.'; setScore(id, got, rows.length);
+  }, () => { rows.forEach(({ s, f }) => { s.value = ''; f.className = 'fb'; }); sum.textContent = ''; });
+  box.appendChild(sum);
+}
+
+function mcTask(t, box, id) {
+  const name = 'q' + id; const labels = [];
+  const opts = t.shuffle === false ? t.opts : shuffle(t.opts);
+  opts.forEach((o, i) => { const l = el('label', 'opt'); const r = el('input'); r.type = 'radio'; r.name = name; r.value = i; l.appendChild(r); l.appendChild(el('span', '', o.t)); box.appendChild(l); labels.push({ l, r, o }); });
+  const f = el('div', 'fb'); box.appendChild(f);
+  addBtns(box, () => {
+    const c = labels.find(x => x.r.checked);
+    if (!c) { fb(f, 'info', 'Bitte zuerst eine Antwort wählen.'); return; }
+    fb(f, c.o.ok ? 'ok' : 'no', (c.o.ok ? '✓ ' : '✗ ') + (c.o.fb || ''));
+    setScore(id, c.o.ok ? 1 : 0, 1);
+  }, () => { labels.forEach(x => x.r.checked = false); f.className = 'fb'; });
+}
+
+function multiTask(t, box, id) {
+  const labels = [];
+  t.opts.forEach(o => { const l = el('label', 'opt'); const r = el('input'); r.type = 'checkbox'; l.appendChild(r); l.appendChild(el('span', '', o.t)); box.appendChild(l); labels.push({ l, r, o }); });
+  const f = el('div', 'fb'); box.appendChild(f);
+  addBtns(box, () => {
+    let got = 0;
+    labels.forEach(x => { const ok = x.r.checked === !!x.o.ok; if (ok) got++; x.l.style.background = x.o.ok ? 'var(--okb)' : (x.r.checked ? 'var(--nob)' : ''); });
+    fb(f, got === labels.length ? 'ok' : 'no', (got === labels.length ? '✓ Alles richtig. ' : '✗ Grün markiert sind die zutreffenden Antworten. ') + (t.fb || ''));
+    setScore(id, got === labels.length ? 1 : 0, 1);
+  }, () => { labels.forEach(x => { x.r.checked = false; x.l.style.background = ''; }); f.className = 'fb'; });
+}
+
+function orderTask(t, box, id) {
+  const list = el('div'); box.appendChild(list);
+  let cur = shuffle(t.items.map((x, i) => i));
+  if (cur.every((v, i) => v === i) && cur.length > 1) cur.reverse();
+  const draw = () => {
+    list.innerHTML = '';
+    cur.forEach((idx, pos) => {
+      const r = el('div', 'ord');
+      const up = el('button', 'mv', '▲'); up.title = 'nach oben'; up.onclick = () => { if (pos > 0) { [cur[pos - 1], cur[pos]] = [cur[pos], cur[pos - 1]]; draw(); } };
+      const dn = el('button', 'mv', '▼'); dn.title = 'nach unten'; dn.onclick = () => { if (pos < cur.length - 1) { [cur[pos + 1], cur[pos]] = [cur[pos], cur[pos + 1]]; draw(); } };
+      r.appendChild(el('b', '', (pos + 1) + '.')); r.appendChild(el('span', 't', t.items[idx])); r.appendChild(up); r.appendChild(dn); list.appendChild(r);
+    });
+  };
+  draw();
+  const f = el('div', 'fb'); box.appendChild(f);
+  addBtns(box, () => {
+    const ok = cur.every((v, i) => v === i);
+    fb(f, ok ? 'ok' : 'no', (ok ? '✓ Richtige Reihenfolge. ' : '✗ Noch nicht. Richtig wäre: ' + t.items.map((x, i) => (i + 1) + '. ' + x.replace(/<[^>]+>/g, '').slice(0, 60) + '…').join(' | ') + ' ') + (t.why || ''));
+    setScore(id, ok ? 1 : 0, 1);
+  }, () => { cur = shuffle(t.items.map((x, i) => i)); draw(); f.className = 'fb'; });
+}
+
+function gapTask(t, box, id) {
+  const p = el('div', 'gap text'); const sels = [];
+  t.parts.forEach(part => {
+    if (typeof part === 'string') p.appendChild(document.createTextNode(part));
+    else { const s = el('select'); s.appendChild(new Option('…', '')); part.opts.forEach((o, i) => s.appendChild(new Option(o, String(i)))); p.appendChild(s); sels.push({ s, part }); }
+  });
+  box.appendChild(p);
+  const f = el('div', 'fb'); box.appendChild(f);
+  addBtns(box, () => {
+    let got = 0;
+    sels.forEach(({ s, part }) => { const ok = s.value === String(part.a); if (ok) got++; s.style.borderColor = ok ? 'var(--ok)' : 'var(--no)'; s.style.background = ok ? 'var(--okb)' : 'var(--nob)'; });
+    fb(f, got === sels.length ? 'ok' : 'no', got + ' von ' + sels.length + ' Lücken passend. ' + (t.why || ''));
+    setScore(id, got, sels.length);
+  }, () => { sels.forEach(({ s }) => { s.value = ''; s.style.borderColor = ''; s.style.background = ''; }); f.className = 'fb'; });
+}
+
+function markTask(t, box, id) {
+  const lg = el('div', 'legend', '<b>Korrekturzeichen:</b> ' + t.tags.map(x => '<span class="tag">' + x[0] + '</span>' + x[1]).join(' &nbsp; '));
+  box.appendChild(lg);
+  const rows = [];
+  t.sents.forEach((st, i) => {
+    const r = el('div', 'row'); r.appendChild(el('div', 'it', '<span style="color:var(--g);font-size:13px">(' + (i + 1) + ')</span> ' + st.t));
+    const s = el('select'); s.appendChild(new Option('– kein Zeichen –', '-'));
+    t.tags.forEach(x => s.appendChild(new Option(x[0] + ' – ' + x[1], x[0])));
+    const w = el('div'); w.appendChild(s); r.appendChild(w);
+    const f = el('div', 'fb'); f.style.flexBasis = '100%'; r.appendChild(f);
+    box.appendChild(r); rows.push({ st, s, f });
+  });
+  const sum = el('div', 'sum');
+  addBtns(box, () => {
+    let got = 0;
+    rows.forEach(({ st, s, f }) => {
+      const ok = st.a.includes(s.value); if (ok) got++;
+      const exp = st.a.map(x => x === '-' ? 'kein Zeichen' : x).join(' oder ');
+      fb(f, ok ? 'ok' : 'no', (ok ? '✓ ' : '✗ Expertenvorschlag: <b>' + exp + '</b>. ') + st.why);
+    });
+    sum.textContent = got + ' von ' + rows.length + ' Einschätzungen stimmen mit dem Expertenvorschlag überein. Abweichungen sind Anlass zum Gespräch – nicht automatisch Fehler.';
+    setScore(id, got, rows.length);
+  }, () => { rows.forEach(({ s, f }) => { s.value = '-'; f.className = 'fb'; }); sum.textContent = ''; }, 'Mit Expertenvorschlag vergleichen');
+  box.appendChild(sum);
+}
+
+function writeTask(t, box, id) {
+  const ta = el('textarea'); ta.placeholder = t.ph || 'Ihr Text …';
+  const key = 'fie-' + D.slug + '-' + id;
+  try { ta.value = localStorage.getItem(key) || ''; } catch (e) { }
+  ta.oninput = () => { try { localStorage.setItem(key, ta.value); } catch (e) { } };
+  box.appendChild(ta);
+  const m = el('div', 'model', '<b>Musterlösung / Vergleichstext:</b><br>' + t.model); box.appendChild(m);
+  const b = el('div', 'btns'); const sh = el('button', '', 'Musterlösung zeigen'); sh.onclick = () => { m.style.display = m.style.display === 'block' ? 'none' : 'block'; };
+  b.appendChild(sh); box.appendChild(b);
+}
+
+function addBtns(box, check, reset, label) {
+  const b = el('div', 'btns'); const c = el('button', '', label || 'Prüfen'); c.onclick = check;
+  const r = el('button', 'sec', 'Zurücksetzen'); r.onclick = reset; b.appendChild(c); b.appendChild(r); box.appendChild(b);
+}
+
+function render() {
+  const m = $('main');
+  D.tasks.forEach((t, i) => {
+    const box = el('section', 'task');
+    if (t.title) box.appendChild(el('h2', '', t.title));
+    if (t.instr) box.appendChild(el('p', 'instr', t.instr));
+    if (t.text) box.appendChild(el('div', 'text', t.text));
+    if (t.q) box.appendChild(el('p', '', '<b>' + t.q + '</b>'));
+    const id = String(i);
+    ({ sort: sortTask, mc: mcTask, multi: multiTask, order: orderTask, gap: gapTask, mark: markTask, write: writeTask, info: () => { } })[t.type](t, box, id);
+    m.appendChild(box);
+  });
+}
+render();
+</script>
+</body></html>
